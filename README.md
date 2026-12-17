@@ -1,7 +1,7 @@
 # UniDorms.ph
 **Dorms near your campus, booked online.** A two-sided student-housing marketplace for the Philippines that connects university students with ID-verified landlords.
 
-🌐 [unidorms.ph](https://unidorms.ph) · **Status:** Parked while it waits on business registration
+🌐 [unidorms.ph](https://unidorms.ph) · **Status:** Completed solo build
 
 ![UniDorms preview](https://brentbuilds.pages.dev/img/unidorms.svg)
 
