@@ -7,7 +7,7 @@
 
 > 🔒 **Source code is private.** This repo is a showcase of the product, its features and its architecture.
 
-![UniDorms home page](img/screenshots/unidorms-home.webp)
+![UniDorms listing page for Vista 309 Katipunan](img/screenshots/unidorms-vista-listing.webp)
 
 ## Who it's for
 - **Students** looking for dorms near DLSU, Ateneo, UP, UST and 12+ other campuses.
@@ -18,7 +18,6 @@
 - **Landlord ID verification** and host reputation
 - **Admin dashboard** for verification and listings
 - **Email notifications**
-- Refundable platform fee for students and a 24-hour move-in guarantee
 - Rate limits and automated tests covering logins and listings
 
 ![UniDorms browse page](img/screenshots/unidorms-browse.webp)
